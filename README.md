@@ -152,6 +152,12 @@ the fleet. It redacts deterministically; `--llm-url` opts in to the local model 
 
 ## Install
 
+> **Catalog updates on hold.** From 31 January 2027 the Hermes plugin catalog accepts updates only from plugins built on
+> Hermes' new Python plugin SDK. Agent Reel cannot move to it yet: `hermes reel render` draws with your
+> configured image generator, and the SDK cannot yet do that from a command-line command.
+> Until Hermes adds this, the catalog listing stays at its current version.
+> The listed version is not affected.
+
 ```bash
 hermes plugins install Sahil-SS9/agent-reel
 hermes plugins enable agent-reel
